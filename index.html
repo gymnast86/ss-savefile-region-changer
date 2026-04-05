@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skyward Sword Save File Region Changer</title>
+</head>
+<body>
+    <p>Select .bin save file</p>
+    <input type="file" id="uploadSaveFile" />
+
+    <p id="detectedRegionLabel">Detected Region:</p>
+
+    <fieldset>
+    <legend>Select a region to change to:</legend>
+
+    <div>
+        <input type="radio" id="SOUE" name="region" value="E" disabled = "true"/>
+        <label for="E">SOUE (The Americas)</label>
+    </div>
+
+    <div>
+        <input type="radio" id="SOUP" name="region" value="P" disabled = "true"/>
+        <label for="P">SOUP (Europe)</label>
+    </div>
+
+    <div>
+        <input type="radio" id="SOUJ" name="region" value="J" disabled = "true"/>
+        <label for="J">SOUJ (Japan)</label>
+    </div>
+
+    <div>
+        <input type="radio" id="SOUK" name="region" value="K" disabled = "true"/>
+        <label for="K">SOUK (Korea)</label>
+    </div>
+    </fieldset>
+
+    <br />
+
+    <button id="processBtn" disabled="true">Change Region</button>
+    <a id="downloadLink" style="display:none"></a>
+
+    <script src="crypto-js.js"></script>
+    <script src="index.js"></script>
+    
+</body>
+</html>
